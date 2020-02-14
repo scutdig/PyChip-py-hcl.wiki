@@ -7,3 +7,5 @@ This guide will introduce PyHCL starting with a simple example. Readers could bu
 The advanced topics shows the advanced features of PyHCL, including parameterization, functional programming, and several useful pre-defined circuit modules. Mastering thses features will allow you to design your hardware easily and quickly. 
 
 So let's get started to PyHCL, with a commonly known simple example, a full adder.
+
+[>>Next(A Simple Example)](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example)
