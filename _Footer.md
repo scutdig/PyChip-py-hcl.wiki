@@ -1,1 +1,0 @@
-[>>Next(A Simple Example)](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example)
