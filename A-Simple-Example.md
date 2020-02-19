@@ -40,7 +40,7 @@ After that, you could found the FIRRTL code and Verilog code in the same directo
 > Emitter.dumpVerilog(Emitter.dump(Emitter.emit(Adder()), "Adder.fir"))
 > ```
 
-
+[<<Prev(Introduction)](https://github.com/scutdig/py-hcl/wiki/Introduction)  [>>Next(Datatypes)](https://github.com/scutdig/py-hcl/wiki/Datatypes)
 
 
 
