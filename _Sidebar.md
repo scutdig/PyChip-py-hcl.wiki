@@ -2,3 +2,4 @@
 * [Short Users Guide to PyHCL](https://github.com/scutdig/py-hcl/wiki/Short-Users-Guide-to-PyHCL)
   * [Introduction](https://github.com/scutdig/py-hcl/wiki/Introduction)
   * [A Simple Example](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example)
+  * [Datatypes](https://github.com/scutdig/py-hcl/wiki/Datatypes)
