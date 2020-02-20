@@ -3,23 +3,23 @@ All circuit elements that defined in PyHCL have to specify their datatyps. The c
 The datatypes in PyHCL could be divided into two categories: the basic/grand datatypes and the composite types. The basic datatypes include unsigned integer, signed integer, and boolean. Corresponds to `U`, `S`, and  `Bool` respectively.  First we give some example of constant or literal values of those datatypes:
 
 ```python
-U(1)	// 1-bit unsigend decimal value 1
-U(0x126) // 12-bit unsigned hexadecimal value 0x126
-U.w(4)(10) // 4-bit unsigned decimal value 10
-S.w(16)(0x11) // 16-bit signed hexadecimal value 0x11
-Bool(True)	// Boolean literal values True
+U(1)	# 1-bit unsigend decimal value 1
+U(0x126) # 12-bit unsigned hexadecimal value 0x126
+U.w(4)(10) # 4-bit unsigned decimal value 10
+S.w(16)(0x11) # 16-bit signed hexadecimal value 0x11
+Bool(True)	# Boolean literal values True
 ```
 
 There are two ways to specify a unsigned or signed integer literal values:
 
-```py
-U(12)	// without width
-U.w(4)(12)	// with width 
+```python
+U(12)	# without width
+U.w(4)(12)	# with width 
 ```
 
 In general, format of defined a unsigned or signed integer literal values is:
 
-```py
+```python
 U.w(<width>)(<values>)
 ```
 
