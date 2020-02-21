@@ -7,11 +7,10 @@ This short guide is for completely new users of PyHCL, if you have the experienc
 5. Circuit Elements
 6. Modules
 7. Case Study: Combinational Circuits
-8. State Elements: Registers and Memories
-9. Case Study: Sequential Circuit
-10. Going Deeper: Advanced topics
-11. Useful Pre-define Circuit Modules
-12. Parameterization
-13. Functional Programming
-14. Get Results
-15. Acknowledgments
+8. Case Study: Sequential Circuit
+9. Going Deeper: Advanced topics
+10. Useful Pre-define Circuit Modules
+11. Parameterization
+12. Functional Programming
+13. Get Results
+14. Acknowledgments
