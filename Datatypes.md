@@ -104,7 +104,7 @@ bun = Bundle(
 
 ```Python
 breg = Reg(Bundle(
-	x=U.w(16),
+  x=U.w(16),
   y=S.w(16),
   z=Bool
 ))
