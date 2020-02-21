@@ -1,6 +1,6 @@
 All circuit elements that defined in PyHCL have to specify their datatyps. The circuit elements supported by PyHCL will describe in details later in section 5. Now we just need to know some of them which are common to use, such as `Reg`, `Wire`, and I/O ports. 
 
-## Basic DataTypes
+## Basic Datatypes
 
 The datatypes in PyHCL could be divided into two categories: the basic/grand datatypes and the composite types. The basic datatypes include unsigned integer, signed integer, and boolean. Corresponds to `U`, `S`, and  `Bool` respectively.  First we give some example of constant or literal values of those datatypes:
 
@@ -45,9 +45,78 @@ Note that `Bool` is 1-bit unsigned integer, so it could directy operate with uns
 
 > In PyHCL library core, basic datatypes are call `cdatatype`. There is actually another `cdatatype` be defined in  PyHCL library, which is `Clock`. However, the `clock` and `reset` port of a module are pre-defined in based class, so we don't have to worry about how to use `Clock` type.
 
+## Composite Datatypes
 
+### Vector
 
+Vector is most commonly used to defined an array of register. To defined a vector, we use `Vec` to do so:
 
+```Python
+Vec(<size>, <cdatatype>)
+```
 
+`size` indicate the size of the vector, `cdatatype` indicate the datatype of the vector, and it must be a basic datatype(`U`, `S`, `Bool`). For example, we define an array of register:
 
+```Python
+rarray = Reg(Vec(4, U.w(16)))	# A 16-bit 4 length unsigned integer register array
+```
 
+We could also index the register array with the operator `[]`, as the built-in operator of Python:
+
+```Python
+# rarray = [U(0), U(1), U(2), U(3)]
+for i in range(0, 4):
+  rarray[i] <<= U(i)
+```
+
+Another commonly used of `Vec` is using in I/O ports. We define a input port `a` using `Vec`:
+
+```Python
+a=Input(Vec(4, U.w(16)))
+```
+
+Which is convenience for multiple inputs or outputs.
+
+> `Vec` in PyHCL would translate as the array definition in FIRRTL, and compile to Verilog. However, the array features may lost in Verilog code. For example, the vector of input port `a` above, after compile to Verilog:
+>
+> ```Verilo
+> input  [15:0] io_a_0,
+> input  [15:0] io_a_1,
+> input  [15:0] io_a_2,
+> input  [15:0] io_a_3,
+> ```
+>
+> We could see that it has divide into 4 individual ports.
+
+### Bundle
+
+Bundle is a collection of different datatypes. It is similar to Chisel Bundle. Actually, in PyHCL's core library, `IO` is actually a Bundle and translate to FIRRTL later on. As a beginner of PyHCL, you could simply treat `Bundle` as the struct data structure of C/C++. The way we define a `Bundle` is similar to `IO`:
+
+```Python
+bun = Bundle(
+  x=U.w(16),
+  y=S.w(16),
+  z=Bool
+)
+```
+
+`x`, `y`, and `z` are the subfield of Bundle. `Bundle` is a datatype, so it must used in a circuit element:
+
+```Python
+breg = Reg(Bundle(
+	x=U.w(16),
+  y=S.w(16),
+  z=Bool
+))
+```
+
+We use `.` operator to access the subfield of the `Bundle`, similar to `IO`:
+
+```Python
+breg.x <<= U(12)
+breg.y <<= S(4)
+breg.z <<= Bool(False)
+io.out <<= breg.x
+```
+
+> `Bundle` is still an experimental feature of PyHCL, we suggest that you only include basic types in `Bundle`.
