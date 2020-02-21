@@ -121,4 +121,4 @@ io.out <<= breg.x
 
 > `Bundle` is still an experimental feature of PyHCL, we suggest that you only include basic types in `Bundle`.
 
-[<<Prev(A Simple Example)](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example)
+[<<Prev(A Simple Example)](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example) [>>Next(Operations)](https://github.com/scutdig/PyChip-py-hcl/wiki/Operations)
