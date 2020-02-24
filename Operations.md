@@ -21,3 +21,5 @@
 | lexp >> rexp  | Logical(U)/Arithmetic(S) shift right |
 |    exp[0]     |          Extract single bit          |
 |   exp[5, 1]   |          Extract bit field           |
+
+[<<Prev(Datatypes)](https://github.com/scutdig/PyChip-py-hcl/wiki/Datatypes) [>>Next(Circuit Elements)](https://github.com/scutdig/PyChip-py-hcl/wiki/Circuit-Elements)
