@@ -1,4 +1,4 @@
-In PyHCL, we use several circuit elements to define the behavior of the circuit. Circuit elements are the major componenet of a module. They define the logic and state behavior of the circuit. In this section, we would introduce some commonly used circuit elements.
+In PyHCL, we use several circuit elements to define the behavior of the circuit. Circuit elements are the major componenet of a module. They define the logic and state behavior of the circuit. In this section, we would introduce some commonly used circuit elements include wire, register, and memory. These three circuit elements could construct almost all circuits.
 
 ## Wire
 
@@ -27,7 +27,7 @@ io.b <<= w	# The same as the example above
 Register is the basic elements in the circuit. Register is state elements, and it is the most important part in sequential circuit. We provide two APIs to define a register:
 
 ```Python
-r1 = Reg(<cdatatype>)				# Register definition without initial value
+r1 = Reg(<cdatatype>)			# Register definition without initial value
 r2 = RegInit(<cdatatype>)		# Register definition with inital value
 ```
 
@@ -67,3 +67,29 @@ lower_bits <<= count[7:0]
 ```
 
 ## Memory
+
+PyHCL only support combinational/asynchronous-read, sequential/synchronous-write memories using register array. Since that lots of memories of different FPGA manufacturer would provide thier own ip cores for memories. We suggest using the blackbox feature of PyHCL to use memories on devices. The blackbox feature will introduce in advanced features in section 9.
+
+We could define a memory similar to the `Vec` datatype:
+
+```Python
+m = Mem(<size>, <cdatatype>)
+```
+
+`size` is the length of the memory, and `cdatatype` is the datatype of the memory, only support basic types. The PyHCL built-in memory is a register array:
+
+```Python
+m = Mem(4, U.w(16))
+```
+
+Which would compile to Verilog code:
+
+```verilog
+reg [15:0] m [0:3];
+```
+
+To indexing the specific element in memory, we use `[]` operator to do so. To be noticed, the index must be PyHCL literal unsigned integer:
+
+```Python
+m[U(0)] <<= U(1)	# Entry 0 becomes unsigned integer value 1
+```
