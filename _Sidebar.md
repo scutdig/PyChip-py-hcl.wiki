@@ -6,3 +6,4 @@
   * [Operations](https://github.com/scutdig/PyChip-py-hcl/wiki/Operations)
   * [Circuit Elements](https://github.com/scutdig/PyChip-py-hcl/wiki/Circuit-Elements)
   * [Module](https://github.com/scutdig/PyChip-py-hcl/wiki/Module)
+  * [Case Study: Combinational Circuits](https://github.com/scutdig/PyChip-py-hcl/wiki/Case-Study:-Combinational-Circuits)
