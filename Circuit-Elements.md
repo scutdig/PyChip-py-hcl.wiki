@@ -93,3 +93,5 @@ To indexing the specific element in memory, we use `[]` operator to do so. To be
 ```Python
 m[U(0)] <<= U(1)	# Entry 0 becomes unsigned integer value 1
 ```
+
+[<<Prev(Operations)](https://github.com/scutdig/PyChip-py-hcl/wiki/Operations) [>>Next(Module)](https://github.com/scutdig/PyChip-py-hcl/wiki/Module)
