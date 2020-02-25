@@ -80,3 +80,5 @@ class iALU(ALU):
 ```
 
 If we re-connect the same port or element, what would gonna happen when compile to FIRRTL or Verilog? The answer is simple, the later connection would overwrite the connection before. So the latest connection would be compile to FIRRTL and Verilog code.
+
+[<<Prev(Circuit Elements)](https://github.com/scutdig/PyChip-py-hcl/wiki/Circuit-Elements) [>>Next(Case Study: Combinational Circuits)](https://github.com/scutdig/PyChip-py-hcl/wiki/Case-Study:-Combinational-Circuits)
