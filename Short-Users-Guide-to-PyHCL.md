@@ -5,7 +5,7 @@ This short guide is for completely new users of PyHCL, if you have the experienc
 3. Datatypes
 4. Operations
 5. Circuit Elements
-6. Modules
+6. Module
 7. Case Study: Combinational Circuits
 8. Case Study: Sequential Circuit
 9. Going Deeper: Advanced topics
