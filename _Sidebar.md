@@ -5,3 +5,4 @@
   * [Datatypes](https://github.com/scutdig/PyChip-py-hcl/wiki/Datatypes)
   * [Operations](https://github.com/scutdig/PyChip-py-hcl/wiki/Operations)
   * [Circuit Elements](https://github.com/scutdig/PyChip-py-hcl/wiki/Circuit-Elements)
+  * [Module](https://github.com/scutdig/PyChip-py-hcl/wiki/Module)
