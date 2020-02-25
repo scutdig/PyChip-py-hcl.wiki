@@ -30,3 +30,17 @@ class Arbiter(Module):
     io.ready <<= io.ch0_ready | io.ch1_ready
     io.data <<= Mux(io.ch0_ready, io.ch0_data, io.ch1_data)
 ```
+
+`Mux` is a pre-defined PyHCL utils, it is a classic combinational component, which select a input channel according to the condition. Those pre-defined components would describe in advanced topics.
+
+We have give two classic combinational circuits for examples. Infact, combinational circuit is easy for learning and design. In the end, we give a exercise for readers: try to design a 8-3 encoder in PyHCL, we give the I/O ports definision of the encoder:
+
+```Python
+class Encoder(Module):
+  	io = IO(
+    		a=Input(U.w(8)),
+      	s=Output(U.w(3)),
+    )
+    
+    # ...
+```
