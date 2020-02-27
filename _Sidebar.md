@@ -2,7 +2,7 @@
 * [Short Users Guide to PyHCL](https://github.com/scutdig/py-hcl/wiki/Short-Users-Guide-to-PyHCL)
 * [Introduction](https://github.com/scutdig/py-hcl/wiki/Introduction)
   * [A Simple Example](https://github.com/scutdig/py-hcl/wiki/A-Simple-Example)
-* [Datatypes](https://github.com/scutdig/PyChip-py-hcl/wiki/Datatypes)
+  * [Datatypes](https://github.com/scutdig/PyChip-py-hcl/wiki/Datatypes)
   * [Operations](https://github.com/scutdig/PyChip-py-hcl/wiki/Operations)
   * [Circuit Elements](https://github.com/scutdig/PyChip-py-hcl/wiki/Circuit-Elements)
   * [Module](https://github.com/scutdig/PyChip-py-hcl/wiki/Module)
