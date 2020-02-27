@@ -1,4 +1,4 @@
-Combinational circuits don't contain any element which could store statement informations. In other words, there are no registers in a combinational circuit. There are only connections or wires in  a combinational circuit. In order that, we could consider the combinational circuit as a graph, the operator are nodes in the graph. In PyHCL, all connections are nodes in the graph. PyHCL would scan the module definision and construct the logic graph of the module. In this process, some pre-define elements may not appear in the graph. Those elements are redundant, and would not reflected to the result code.
+Combinational circuits don't contain any element which could store statement informations. In other words, there are no registers in a combinational circuit. There are only connections or wires in  a combinational circuit. In order that, we could consider the combinational circuit as a graph, the operator are nodes in the graph. In PyHCL, all connections are nodes in the graph. PyHCL would scan the module definition and construct the logic graph of the module. In this process, some pre-define elements may not appear in the graph. Those elements are redundant, and would not reflected to the result code.
 
 3 to 8 decoder is a very classic combinational circuit. Also, the ALU we define in the previous section is also a classic combinational circuit. We give a example of 3 to 8 decoder:
 
@@ -33,7 +33,7 @@ class Arbiter(Module):
 
 `Mux` is a pre-defined PyHCL utils, it is a classic combinational component, which select a input channel according to the condition. Those pre-defined components would describe in advanced topics.
 
-We have give two classic combinational circuits for examples. Infact, combinational circuit is easy for learning and design. In the end, we give a exercise for readers: try to design a 8-3 encoder in PyHCL, we give the I/O ports definision of the encoder:
+We have give two classic combinational circuits for examples. Infact, combinational circuit is easy for learning and design. In the end, we give a exercise for readers: try to design a 8-3 encoder in PyHCL, we give the I/O ports definition of the encoder:
 
 ```Python
 class Encoder(Module):
