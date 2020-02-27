@@ -44,3 +44,5 @@ class Encoder(Module):
     
     # ...
 ```
+
+[<<Prev(Module)](https://github.com/scutdig/PyChip-py-hcl/wiki/Module) [>>Next(Case Study: Sequential Circuits)](https://github.com/scutdig/PyChip-py-hcl/wiki/Case-Study:-Sequential-Circuits)
